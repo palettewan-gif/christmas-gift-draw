@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>2026 聖誕交換禮物派對</title>
+<title>2026 交換禮物派對</title>
 <style>
 * { box-sizing: border-box; }
 body {
@@ -217,6 +217,7 @@ document.getElementById("drawForm").addEventListener(
     try {
       const result = await rpc("get_my_draw", {
         p_event_slug: EVENT_SLUG,
+        p_name: name,
         p_access_token: token
       });
 
